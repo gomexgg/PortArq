@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil de Arquitecto - PortArq</title>
+    <link rel="stylesheet" href="../CSS/index.css">
+    <link rel="stylesheet" href="../CSS/Estilos.css">
+    <link rel="stylesheet" href="../CSS/PerfilArquitecto.css">
+    <link rel="stylesheet" href="../CSS/Proyectos.css">
+</head>
+
+<body>
+    <div class="contenedor-imagen">
+        <img src="../IMG/arq8.jpg" alt="imagen de perfil">
+        <nav1>
+            <ul>
+                <li><a href="../INDEX.html" class="logo">PortArq</a></li>
+            </ul>
+        </nav1>
+        <nav>
+            <ul>
+                <li><a href="Proyectos.html">Explorar Proyectos</a></li>
+                <li><a href="MisProyectos.html">Mis Proyectos</a></li>
+                <li class="dropdown">
+                    <a href="#" id="userIcon" class="icon-link">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="12" cy="7" r="4"></circle>
+                        </svg>
+                    </a>
+
+                    <div id="dropdownMenu" class="dropdown-content">
+                        <a href="CrearCuenta.html">Iniciar Sesion</a>
+                        <a href="AdministrarCuenta.html">Mi Cuenta</a>
+                        <a href="SubirProyecto.html">Administrar Proyectos</a>
+                    </div>
+                </li>
+                </li>
+            </ul>
+        </nav>
+        <a href="#contenidoPrincipal" class="btn-scroll-down">
+            🢃
+        </a>
+    </div>
+
+    <div class="perfil-container" id="contenidoPrincipal">
+        <header class="perfil-header">
+            <div class="perfil-info">
+            </div>
+            <img id="perfil-avatar" src="" alt="Foto de Perfil" class="perfil-avatar">
+            <div class="perfil-info">
+                <h1 id="perfil-nombre"></h1>
+                <p id="perfil-especialidad" class="especialidad"></p>
+                <div class="perfil-contacto">
+                    <p><strong>Email:</strong> <a id="perfil-email" href=""></a></p>
+                </div>
+                <div id="perfil-redes" class="perfil-redes">
+                </div>
+            </div>
+        </header>
+
+        <section class="perfil-section">
+            <h2>Sobre Mí</h2>
+            <p id="perfil-bio"></p>
+        </section>
+
+        <section class="perfil-section">
+            <h2>Proyectos</h2>
+
+            <div class="projects-grid" id="proyectosArquitecto">
+            </div>
+        </section>
+        </main>
+    </div>
+
+    <div class="burbuja-flotante">
+        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+        </svg>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section about">
+                <h3 class="logo-text">PortArq</h3>
+                <p>
+                    Una plataforma especializada para exposición, organización y gestión de proyectos para arquitectos.
+                </p>
+            </div>
+            <div class="footer-section links">
+                <h3>Enlaces Rápidos</h3>
+                <ul>
+                    <li><a href="../INDEX.html">Inicio</a></li>
+                    <li><a href="Proyectos.html">Proyectos</a></li>
+                    <li><a href="SobreNosotros.html">Nuestra Empresa</a></li>
+                    <li><a href="Contactanos.html">Contáctanos</a></li>
+                </ul>
+            </div>
+            <div class="footer-section social">
+                <h3>Síguenos</h3>
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">X</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 PortArq. Todos los derechos reservados.</p>
+            <p>Diseñado y desarrollado por DevPME</p>
+        </div>
+    </footer>
+
+    <script src="../JS/AdministrarCuentas.js"></script>
+    <script src="../JS/chatbot.js"></script>
+    <script src="../JS/scrollDown.js"></script>
+
+    <script src="../JS/projects.js"></script>
+    <script src="../JS/architects.js"></script>
+    <script src="../JS/perfilArquitecto.js"></script>
+
+</body>
+
+</html>

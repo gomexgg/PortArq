@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explorar Proyectos - PortArq</title>
+    <link rel="stylesheet" href="../CSS/index.css">
+    <link rel="stylesheet" href="../CSS/Estilos.css">
+    <link rel="stylesheet" href="../CSS/Proyectos.css">
+</head>
+
+<body>
+    <div class="contenedor-imagen">
+        <img src="../IMG/arq7.jpg" alt="imagen inicio">
+
+        <nav1>
+            <ul>
+                <li><a href="../INDEX.html" class="logo">PortArq</a></li>
+            </ul>
+        </nav1>
+        <nav>
+            <ul>
+                <li><a href="Proyectos.html">Explorar Proyectos</a></li>
+                <li><a href="MisProyectos.html">Mis Proyectos</a></li>
+                <li class="dropdown">
+                    <a href="#" id="userIcon" class="icon-link">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="12" cy="7" r="4"></circle>
+                        </svg>
+                    </a>
+
+                    <div id="dropdownMenu" class="dropdown-content">
+                        <a href="CrearCuenta.html">Iniciar Sesion</a>
+                        <a href="AdministrarCuenta.html">Mi Cuenta</a>
+                        <a href="SubirProyecto.html">Administrar Proyectos</a>
+                    </div>
+                </li>
+                </li>
+            </ul>
+        </nav>
+        <a href="#contenidoPrincipal" class="btn-scroll-down">
+            🢃
+        </a>
+    </div>
+
+    <div class="Proyectos" id="contenidoPrincipal">
+        <h2>Explorar</h2>
+        <p>Descubre increíbles proyectos y arquitectos talentosos.</p>
+
+        <div class="tabs-navigation">
+            <button class="tab-link active" onclick="openTab(event, 'explore-projects')">Proyectos</button>
+            <button class="tab-link" onclick="openTab(event, 'explore-architects')">Arquitectos</button>
+        </div>
+
+        <div id="explore-projects" class="tab-content active">
+
+            <div class="projects-filters">
+                <div class="search-box">
+                    <input type="text" id="projectSearch" placeholder="Buscar proyectos, arquitectos...">
+                    <span class="search-icon">🔍</span>
+                </div>
+                <div class="filter-options">
+                    <select class="filter-select" id="filterStyle">
+                        <option value="">Todos los estilos</option>
+                        <option value="minimalista">Minimalista</option>
+                        <option value="moderno">Moderno</option>
+                        <option value="contemporaneo">Contemporáneo</option>
+                        <option value="gotico">Gótico</option>
+                        <option value="colonial">Colonial</option>
+                        <option value="rustico">Rústico</option>
+                        <option value="industrial">Industrial</option>
+                        <option value="sostenible">Sostenible</option>
+                    </select>
+
+                    <select class="filter-select" id="filterType">
+                        <option value="">Todos los tipos</option>
+                        <option value="residencial">Residencial</option>
+                        <option value="comercial">Comercial</option>
+                        <option value="industrial">Industrial</option>
+                        <option value="institucional">Institucional</option>
+                    </select>
+
+                    <select class="filter-select" id="filterSort">
+                        <option value="newest">Más recientes</option>
+                        <option value="popular">Más populares</option>
+                        <option value="rating">Mejor calificados</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="projects-grid" id="projectsGrid">
+            </div>
+
+        </div>
+        <div id="explore-architects" class="tab-content">
+
+            <div class="projects-filters">
+                <div class="search-box">
+                    <input type="text" id="architectSearch"
+                        placeholder="Buscar arquitectos por nombre o especialidad...">
+                    <span class="search-icon">🔍</span>
+                </div>
+            </div>
+            <div class="projects-grid" id="architectsGrid">
+            </div>
+        </div>
+
+        <div class="projects-grid" id="architectsGrid">
+        </div>
+
+    </div>
+    </div>
+    <div class="burbuja-flotante">
+        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+        </svg>
+    </div>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section about">
+                <h3 class="logo-text">PortArq</h3>
+                <p>
+                    Una plataforma especializada para exposición, organización y gestión de proyectos para arquitectos.
+                </p>
+            </div>
+            <div class="footer-section links">
+                <h3>Enlaces Rápidos</h3>
+                <ul>
+                    <li><a href="../INDEX.html">Inicio</a></li>
+                    <li><a href="Proyectos.html">Proyectos</a></li>
+                    <li><a href="SobreNosotros.html">Nuestra Empresa</a></li>
+                    <li><a href="Contactanos.html">Contáctanos</a></li>
+                </ul>
+            </div>
+            <div class="footer-section social">
+                <h3>Síguenos</h3>
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">X</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 PortArq. Todos los derechos reservados.</p>
+            <p>Diseñado y desarrollado por DevPME</p>
+        </div>
+    </footer>
+
+    <script src="../JS/AdministrarCuentas.js"></script>
+    <script src="../JS/chatbot.js"></script>
+    <script src="../JS/projectGallery.js"></script>
+    <script src="../JS/architects.js"></script>
+    <script src="../JS/scrollDown.js"></script>
+    <script>
+        function openTab(evt, tabName) {
+            var i, tabcontent, tablinks;
+
+            tabcontent = document.getElementsByClassName("tab-content");
+            for (i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].style.display = "none";
+                tabcontent[i].classList.remove("active");
+            }
+
+            tablinks = document.getElementsByClassName("tab-link");
+            for (i = 0; i < tablinks.length; i++) {
+                tablinks[i].classList.remove("active");
+            }
+
+            document.getElementById(tabName).style.display = "block";
+            document.getElementById(tabName).classList.add("active");
+            evt.currentTarget.classList.add("active");
+        }
+
+        // --- INICIO DE LA NUEVA LÓGICA DE BÚSQUEDA ---
+
+        // Variable para guardar la lista completa de arquitectos
+        let allArchitects = [];
+
+        // Función para RENDERIZAR la lista de arquitectos
+        function renderArchitects(architectList) {
+            const container = document.getElementById('architectsGrid');
+            if (!container) return;
+
+            container.innerHTML = ''; // Limpiar
+
+            // Mensaje si no hay resultados
+            if (architectList.length === 0) {
+                container.innerHTML = '<p style="text-align: center; color: #666; width: 100%;">No se encontraron arquitectos.</p>';
+                return;
+            }
+
+            // Crear y añadir las tarjetas de arquitecto
+            architectList.forEach(architect => {
+                const architectCard = document.createElement('a');
+                architectCard.href = `PerfilArquitecto.html?id=${architect.id}`;
+                architectCard.className = 'architect-card';
+                architectCard.innerHTML = `
+                    <img src="${architect.avatar}" alt="${architect.name}" class="architect-avatar" onerror="this.src='../IMG/default-avatar.jpg'">
+                    <h3 class="architect-name">${architect.name}</h3>
+                    <p class="architect-specialty">${architect.specialty}</p>
+                `;
+                container.appendChild(architectCard);
+            });
+        }
+
+        // Función para CARGAR la lista inicial de arquitectos
+        function loadArchitects() {
+            const architectDB = new ArchitectManager();
+            allArchitects = architectDB.architects; // Guardar en la variable global
+            renderArchitects(allArchitects); // Renderizar la lista completa
+        }
+
+        // Función para FILTRAR la lista de arquitectos
+        function filterArchitects() {
+            // Obtener el término de búsqueda de la NUEVA barra
+            const searchTerm = document.getElementById('architectSearch').value.toLowerCase();
+
+            // Filtrar la lista guardada
+            const filteredList = allArchitects.filter(architect => {
+                const matchesName = architect.name.toLowerCase().includes(searchTerm);
+                const matchesSpecialty = architect.specialty.toLowerCase().includes(searchTerm);
+                return matchesName || matchesSpecialty;
+            });
+
+            // Volver a renderizar la cuadrícula con la lista filtrada
+            renderArchitects(filteredList);
+        }
+
+        // Cargar los arquitectos y configurar los listeners
+        document.addEventListener('DOMContentLoaded', () => {
+            // Cargar la lista inicial de arquitectos
+            loadArchitects();
+
+            // Configurar el listener para la NUEVA barra de búsqueda
+            const architectSearchInput = document.getElementById('architectSearch');
+            if (architectSearchInput) {
+                // Cada vez que el usuario teclea, llama a filterArchitects
+                architectSearchInput.addEventListener('input', filterArchitects);
+            }
+
+            // Asegurarnos que la pestaña de proyectos se muestre por defecto
+            document.getElementById("explore-projects").style.display = "block";
+        });
+
+        // --- FIN DE LA NUEVA LÓGICA DE BÚSQUEDA ---
+    </script>
+</body>
+
+</html>

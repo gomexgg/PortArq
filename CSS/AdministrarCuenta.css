@@ -1,0 +1,1252 @@
+.admin-container {
+    max-width: 1200px;
+    margin: 0 auto; /* Centrado */
+    padding: 40px 20px;
+}
+
+.admin-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.admin-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: #000;
+}
+
+.admin-header p {
+    font-size: 1.1rem;
+    color: #666;
+}
+
+.admin-content {
+    display: grid;
+    gap: 40px;
+}
+
+.info-section, .projects-section, .existing-projects {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    max-width: 1200px; /* Límite máximo */
+    margin: 0 auto; /* Centrado */
+}
+
+.info-section h2, .projects-section h2, .existing-projects h2 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: #000;
+    border-bottom: 2px solid #000;
+    padding-bottom: 10px;
+    width: 100%; /* Ocupa todo el ancho disponible */
+    max-width: 100%; /* No más ancho que el contenedor */
+}
+
+/* Form Styles */
+.personal-form, .project-form {
+    display: grid;
+    gap: 20px;
+    max-width: 100%; /* Se adapta al contenedor */
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    max-width: 100%;
+}
+
+.form-group label {
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.form-group input, .form-group textarea, .form-group select {
+    padding: 12px 16px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit;
+    transition: border-color 0.3s;
+    max-width: 100%; /* No se salen del contenedor */
+    box-sizing: border-box; /* Incluye padding en el ancho */
+}
+
+.form-group input:focus, .form-group textarea:focus, .form-group select:focus {
+    border-color: #000;
+    outline: none;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 100px;
+    max-width: 100%;
+}
+
+/* Tags Container */
+.tags-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 10px;
+    margin-top: 10px;
+    max-width: 100%;
+}
+
+.tag-checkbox {
+    display: flex;
+    align-items: center;
+    padding: 10px 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.tag-checkbox:hover {
+    border-color: #000;
+}
+
+.tag-checkbox input[type="checkbox"] {
+    margin-right: 10px;
+}
+
+.tag-checkbox input[type="checkbox"]:checked + span {
+    font-weight: bold;
+    color: #000;
+}
+
+.tag-checkbox input[type="checkbox"]:checked ~ .tag-checkbox {
+    border-color: #000;
+    background-color: #f8f8f8;
+}
+
+.tag-count {
+    margin-top: 5px;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+/* File Uploads */
+#fileUploads {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 100%;
+}
+
+.file-input-group {
+    display: flex;
+    gap: 10px;
+    align-items: start;
+    max-width: 100%;
+}
+
+.file-input-group input[type="file"] {
+    flex: 1;
+    max-width: 100%;
+}
+
+.file-input-group input[type="text"] {
+    flex: 2;
+    max-width: 100%;
+}
+
+.remove-file {
+    background: #ff4444;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.8rem;
+}
+
+.remove-file:hover {
+    background: #cc0000;
+}
+
+.btn-add-file {
+    background: #000;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: background 0.3s;
+    font-size: 0.9rem;
+    width: fit-content;
+    max-width: 100%;
+}
+
+.btn-add-file:hover {
+    background: #333;
+}
+
+.btn-guardar, .btn-submit-project {
+    background: #000;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+    margin-top: 20px;
+    width: fit-content;
+    max-width: 100%;
+}
+
+.btn-guardar:hover, .btn-submit-project:hover {
+    background: #333;
+}
+
+/* Projects List */
+.projects-list {
+    display: grid;
+    gap: 20px;
+    max-width: 100%;
+}
+
+.project-card {
+    background: #f8f8f8;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 4px solid #000;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.project-card h3 {
+    margin: 0 0 10px 0;
+    color: #000;
+}
+
+.project-tags {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+    max-width: 100%;
+}
+
+.project-tag {
+    background: #000;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+}
+
+.project-description {
+    color: #666;
+    margin-bottom: 10px;
+    max-width: 100%;
+}
+
+.project-files {
+    font-size: 0.9rem;
+    color: #888;
+    max-width: 100%;
+}
+
+.no-projects {
+    text-align: center;
+    padding: 40px;
+    color: #666;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .admin-container {
+        padding: 20px 15px;
+    }
+    
+    .admin-content {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .info-section, .projects-section, .existing-projects {
+        padding: 20px;
+    }
+    
+    .tags-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .file-input-group {
+        flex-direction: column;
+    }
+    
+    /* Botones más pequeños en móvil */
+    .btn-add-file {
+        padding: 6px 12px;
+        font-size: 0.8rem;
+        width: 100%;
+        text-align: center;
+    }
+    
+    .btn-guardar, .btn-submit-project {
+        padding: 8px 16px;
+        font-size: 0.8rem;
+        width: 100%;
+    }
+}
+
+.styles-section {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    margin-bottom: 30px;
+    max-width: 100%;
+}
+
+.styles-container {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 10px;
+    margin-top: 15px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+    max-width: 100%;
+}
+
+.style-checkbox {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 12px 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-align: center;
+    flex-shrink: 0;
+    min-width: 100px;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.style-checkbox:hover {
+    border-color: #000;
+    transform: translateY(-2px);
+}
+
+.style-checkbox input[type="checkbox"] {
+    margin-bottom: 8px;
+}
+
+.style-checkbox input[type="checkbox"]:checked + .style-icon {
+    color: #000;
+    transform: scale(1.1);
+}
+
+.style-icon {
+    font-size:24px;
+    margin-bottom: 8px;
+    transition: all 0.3s;
+}
+
+.style-name {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.tags-summary {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+    padding: 15px;
+    background: #f8f8f8;
+    border-radius: 8px;
+    max-width: 100%;
+}
+
+.tag-group {
+    text-align:center;
+}
+
+.tag-group h4 {
+    margin: 0 0 5px 0;
+    color: #333;
+    font-size: 14px;
+}
+
+.tag-count{
+    font-size:18px;
+    font-weight:bold;
+    color: #000;
+}
+
+/* Layout con menú lateral */
+.admin-layout {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+/* Menú lateral */
+.admin-sidebar {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    padding: 0;
+    height: fit-content;
+    position: sticky;
+    top: 100px;
+}
+
+.sidebar-header {
+    padding: 25px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.sidebar-header h2 {
+    margin: 0;
+    color: #000;
+    font-size: 1.4rem;
+}
+
+.sidebar-nav {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar-nav li {
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.sidebar-nav li:last-child {
+    border-bottom: none;
+}
+
+.sidebar-nav a {
+    display: flex;
+    align-items: center;
+    padding: 18px 25px;
+    text-decoration: none;
+    color: #333;
+    transition: all 0.3s;
+    font-weight: 500;
+}
+
+.sidebar-nav a:hover {
+    background: #f8f8f8;
+    color: #000;
+}
+
+.sidebar-nav a.active {
+    background: #000;
+    color: white;
+}
+
+.sidebar-icon {
+    margin-right: 12px;
+    font-size: 18px;
+    width: 20px;
+    text-align: center;
+}
+
+/* Contenido principal */
+.admin-main {
+    min-height: 600px;
+}
+
+.admin-section {
+    display: none;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    margin-bottom: 30px;
+}
+
+.admin-section.active {
+    display: block;
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Sección de suscripción */
+.subscription-status {
+    background: linear-gradient(135deg, #000, #333);
+    color: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.subscription-info h3 {
+    margin: 0 0 10px 0;
+    font-size: 1.3rem;
+}
+
+.subscription-badge {
+    display: inline-block;
+    padding: 5px 12px;
+    background: #00d26a;
+    color: white;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+.subscription-badge.inactive {
+    background: #ff4444;
+}
+
+.subscription-details {
+    margin: 15px 0;
+}
+
+.btn-renew {
+    background: #fff;
+    color: #000;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-renew:hover {
+    background: #f0f0f0;
+    transform: translateY(-2px);
+}
+
+/* Estadísticas */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin: 25px 0;
+}
+
+.stat-card {
+    background: #f8f8f8;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    border-left: 4px solid #000;
+}
+
+.stat-number {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #000;
+    display: block;
+}
+
+.stat-label {
+    color: #666;
+    font-size: 14px;
+}
+/* --- Estilos para Foto de Perfil --- */
+.profile-picture-container {
+    text-align: center;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #f0f0f0;
+    padding-bottom: 30px;
+}
+
+.profile-preview-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /* Hace la imagen redonda */
+    object-fit: cover;
+    border: 4px solid #fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 15px;
+    background-color: #f8f8f8; /* Color de fondo por si no carga */
+}
+
+.profile-picture-container .btn-upload-picture {
+    background: #000;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 0.9rem;
+    transition: background 0.3s;
+    width: fit-content; /* Esta regla ahora sí ganará */
+}
+
+.btn-upload-picture:hover {
+    background: #333;
+}
+
+/* Estilos para la sección de suscripción */
+.subscription-status {
+    background: linear-gradient(135deg, #000, #333);
+    color: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.subscription-info h3 {
+    margin: 0 0 10px 0;
+    font-size: 1.3rem;
+    display: flex;
+    align-items: center;
+}
+
+.subscription-badge {
+    display: inline-block;
+    padding: 5px 12px;
+    background: #00d26a;
+    color: white;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+.subscription-badge.inactive {
+    background: #ff4444;
+}
+
+.subscription-details {
+    margin: 15px 0;
+}
+
+.subscription-details p {
+    margin: 8px 0;
+}
+
+/* Planes de suscripción */
+.subscription-plans {
+    margin: 30px 0;
+}
+
+.subscription-plans h3 {
+    margin-bottom: 20px;
+    color: #000;
+    font-size: 1.4rem;
+}
+
+.plans-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.plan-card {
+    background: #f8f8f8;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+    border: 2px solid transparent;
+    position: relative;
+    overflow: hidden;
+}
+
+.plan-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.plan-card.popular {
+    border-color: #00d26a;
+    transform: scale(1.05);
+}
+
+.popular-badge {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: #00d26a;
+    color: white;
+    padding: 5px 15px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    border-bottom-left-radius: 8px;
+}
+
+.plan-header {
+    margin-bottom: 20px;
+}
+
+.plan-name {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #000;
+}
+
+.plan-price {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin: 15px 0;
+    color: #000;
+}
+
+.plan-price span {
+    font-size: 1rem;
+    color: #666;
+}
+
+.plan-features {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+    text-align: left;
+}
+
+.plan-features li {
+    padding: 8px 0;
+    border-bottom: 1px solid #e0e0e0;
+    position: relative;
+    padding-left: 25px;
+}
+
+.plan-features li:before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #00d26a;
+    font-weight: bold;
+}
+
+.plan-features li:last-child {
+    border-bottom: none;
+}
+
+.btn-select-plan {
+    background: #000;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+    width: 100%;
+    margin-top: 15px;
+}
+
+.btn-select-plan:hover {
+    background: #333;
+}
+
+/* Métodos de pago */
+.payment-methods {
+    margin: 30px 0;
+}
+
+.payment-methods h3 {
+    margin-bottom: 15px;
+    color: #000;
+    font-size: 1.4rem;
+}
+
+.payment-options {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn-payment-method {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 20px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    background: white;
+    cursor: pointer;
+    transition: all 0.3s;
+    flex: 1;
+    min-width: 200px;
+    justify-content: center;
+}
+
+.btn-payment-method:hover {
+    border-color: #000;
+}
+
+.btn-payment-method.active {
+    border-color: #000;
+    background: #f8f8f8;
+}
+
+.payment-icon {
+    font-size: 1.2rem;
+}
+
+/* Acciones de suscripción */
+.subscription-actions {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.btn-cancelar {
+    background: #ff4444;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-cancelar:hover {
+    background: #cc0000;
+}
+
+.btn-actualizar {
+    background: #000;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-actualizar:hover {
+    background: #333;
+}
+
+/* Modal de pago */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    animation: fadeIn 0.3s;
+}
+
+.modal-content {
+    background-color: white;
+    margin: 5% auto;
+    border-radius: 12px;
+    width: 90%;
+    /* ANCHO DESEADO */
+    max-width: 500px;
+    overflow-y:auto;
+    max-height: 80vh;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2); /* Sombra más pronunciada */
+    animation: slideIn 0.3s;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideIn {
+    from { transform: translateY(-50px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between; /* Ajustado de 'between' a 'space-between' */
+    align-items: center;
+    padding: 25px; /* Aumentado el padding */
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.modal-header h3 {
+    margin: 0;
+    color: #000;
+    font-size: 1.4rem; /* Título un poco más grande */
+    font-weight: 700;
+    flex: 1;
+}
+
+.close-modal {
+    font-size: 1.8rem; /* Icono X más grande */
+    cursor: pointer;
+    color: #666;
+}
+
+.close-modal:hover {
+    color: #000;
+}
+
+.modal-body {
+    padding: 25px;
+}
+
+.payment-form {
+    display: none;
+}
+
+.payment-form.active {
+    display: block;
+}
+
+.payment-form h4 {
+    margin-bottom: 25px; /* Más espacio */
+    color: #000;
+    font-size: 1.2rem;
+    font-weight: 600;
+    border-bottom: 1px dashed #eee; /* Separador sutil */
+    padding-bottom: 10px;
+}
+
+/* 💳 Formulario de tarjeta REDISEÑO 💳 */
+#cardForm .form-group {
+    margin-bottom: 25px; /* Más espacio entre grupos */
+}
+
+#cardForm .form-group label {
+    font-weight: 700; /* Etiquetas más audaces */
+    color: #000;
+}
+
+#cardForm .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+#cardForm input {
+    width: 100%;
+    padding: 14px 18px; /* Padding más generoso */
+    border: 2px solid #ddd; /* Borde más grueso */
+    border-radius: 10px; /* Bordes más redondeados */
+    font-size: 1.05rem;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+#cardForm input:focus {
+    border-color: #000;
+    box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.1); /* Sombra al enfocarse */
+    outline: none;
+}
+
+/* Botón de pago REDISEÑO */
+.btn-pagar {
+    background: #000;
+    color: white;
+    border: none;
+    padding: 15px 30px; /* Botón más grande */
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+    width: 100%;
+    margin-top: 25px; /* Más espacio superior */
+    letter-spacing: 0.5px;
+}
+
+.btn-pagar:hover {
+    background: #333;
+    transform: translateY(-2px); /* Efecto 3D sutil */
+}
+
+/* Pago en efectivo */
+.cash-instructions {
+    background: #f8f8f8;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.reference-info {
+    margin-bottom: 20px;
+}
+
+.reference-number {
+    background: white;
+    padding: 15px;
+    border-radius: 6px;
+    margin: 15px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.reference-number span {
+    font-family: monospace;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+.btn-copy {
+    background: #000;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.btn-copy:hover {
+    background: #333;
+}
+
+.payment-details {
+    margin: 15px 0;
+}
+
+.oxxo-instructions ol {
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+.oxxo-instructions li {
+    margin-bottom: 8px;
+}
+
+.btn-confirm-cash {
+    background: #666;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: not-allowed;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.btn-confirm-cash.active {
+    background: #00d26a; /* Color de éxito */
+    cursor: pointer;
+}
+
+.btn-confirm-cash.active:hover {
+    background: #00b355;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .plans-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .plan-card.popular {
+        transform: none;
+    }
+    
+    .payment-options {
+        flex-direction: column;
+    }
+    
+    .btn-payment-method {
+        min-width: auto;
+    }
+    
+    .subscription-actions {
+        flex-direction: column;
+    }
+    
+    .modal-content {
+        width: 95%;
+        margin: 10% auto;
+    }
+    
+    #cardForm .form-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ===== SOLUCIÓN DEFINITIVA PARA EL MODAL DE PAGO ===== */
+
+/* Asegurar que los formularios estén ocultos por defecto */
+#cardPayment, 
+#cashPayment {
+    display: none !important;
+}
+
+/* Mostrar solo el formulario que tenga la clase active */
+#cardPayment.active, 
+#cashPayment.active {
+    display: block !important;
+}
+
+/* Forzar la visibilidad cuando tienen ambas clases */
+.payment-form.active {
+    display: block !important;
+}
+
+/* Ocultar cuando no tienen active */
+.payment-form:not(.active) {
+    display: none !important;
+}
+
+/* Estilos específicos para el contenido del modal */
+.modal-body {
+    padding: 25px;
+    min-height: 300px; /* Altura mínima para evitar saltos */
+}
+
+/* Asegurar que el contenido de efectivo sea visible */
+.cash-instructions {
+    background: #f8f8f8;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.reference-info {
+    margin-bottom: 20px;
+}
+
+.reference-number {
+    background: white;
+    padding: 15px;
+    border-radius: 6px;
+    margin: 15px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.reference-number span {
+    font-family: monospace;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+.btn-copy {
+    background: #000;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.btn-copy:hover {
+    background: #333;
+}
+
+.payment-details {
+    margin: 15px 0;
+}
+
+.oxxo-instructions ol {
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+.oxxo-instructions li {
+    margin-bottom: 8px;
+}
+
+.btn-confirm-cash {
+    background: #666;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: not-allowed;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.btn-confirm-cash.active {
+    background: #00d26a;
+    cursor: pointer;
+}
+
+.btn-confirm-cash.active:hover {
+    background: #00b355;
+}
+
+/* ===== PESTAÑAS DE MÉTODOS DE PAGO ===== */
+.payment-tabs {
+    display: flex;
+    border-bottom: 1px solid #e0e0e0;
+    background: #f8f8f8;
+    border-radius: 12px 12px 0 0;
+}
+
+.payment-tab {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 15px 20px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #666;
+    transition: all 0.3s ease;
+    border-bottom: 3px solid transparent;
+}
+
+.payment-tab:hover {
+    background: rgba(0, 0, 0, 0.05);
+    color: #333;
+}
+
+.payment-tab.active {
+    color: #000;
+    border-bottom-color: #000;
+    background: white;
+    font-weight: 600;
+}
+
+.payment-tab .payment-icon {
+    font-size: 1.1rem;
+}
+
+/* Ajustar el modal body para las pestañas */
+.modal-body {
+    padding: 25px;
+    min-height: 400px; /* Más altura para el contenido */
+}
+
+/* Mejorar la visibilidad de los formularios */
+.payment-form {
+    display: none;
+    animation: fadeIn 0.3s ease;
+}
+
+.payment-form.active {
+    display: block;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Asegurar que el contenido sea visible */
+#cardPayment.active,
+#cashPayment.active {
+    display: block !important;
+}
